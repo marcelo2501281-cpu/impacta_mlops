@@ -5,4 +5,4 @@ seaborn==0.13.2
 ipykernel==7.1.0
 scikit-learn==1.7.2
 mlflow==3.6.0
-
+tpytest==9.0.2
